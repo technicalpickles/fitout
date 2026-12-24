@@ -1,7 +1,5 @@
 # Profiles Feature Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Add composable user-global profiles so plugin sets can be shared across projects.
 
 **Architecture:** Profiles are TOML files at `~/.config/fettle/profiles/<name>.toml`. Projects reference them via `profiles = ["name"]`. The `default` profile auto-includes if present. Plugins merge additively with provenance tracking for status output.

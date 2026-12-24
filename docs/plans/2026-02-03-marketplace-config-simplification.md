@@ -1,7 +1,5 @@
 # Marketplace Config Simplification Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Simplify marketplace config from named key-value pairs to a simple list of source URLs, using `claude plugin marketplace list --json` to check installation status.
 
 **Architecture:** Change config from `[marketplaces]` table with `name = "url"` entries to `marketplaces = ["url1", "url2"]` array. Use Claude CLI's JSON output to determine installed marketplaces by matching source URLs/repos instead of directory names.

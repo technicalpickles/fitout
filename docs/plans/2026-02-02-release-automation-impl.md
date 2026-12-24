@@ -1,7 +1,5 @@
 # Release Automation Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Set up semantic-release to automatically version and publish fitout on every merge to main.
 
 **Architecture:** Add semantic-release with plugins for changelog generation, npm publishing, and GitHub releases. Separate CI (PRs) from Release (main pushes) workflows.
