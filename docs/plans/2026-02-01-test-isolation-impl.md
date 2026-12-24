@@ -1,7 +1,5 @@
 # Test Isolation Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Centralize all config path resolution in `src/paths.ts` with env var overrides, enabling tests to run without touching real user directories.
 
 **Architecture:** Create `src/paths.ts` as single source of truth for all path functions. Create `src/test-utils.ts` for test isolation helper. Migrate existing path functions from `init.ts`, `context.ts`, `globalConfig.ts`, `marketplace.ts`. Update all tests to use isolation helper.

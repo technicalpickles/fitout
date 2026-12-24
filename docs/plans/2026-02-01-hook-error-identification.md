@@ -1,7 +1,5 @@
 # Hook Error Identification Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Make fettle errors identifiable when SessionStart hooks fail by writing prefixed errors to stderr.
 
 **Architecture:** Add a `writeHookError()` function that writes `[fettle] <message>` to stderr. Update `runInstall()` to use it for all error paths in hook mode. Claude Code shows stderr to users on hook failure, so this makes fettle errors visible and identifiable.

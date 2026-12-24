@@ -1,7 +1,5 @@
 # Minimum Version Constraints Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Add minimum version constraints (`>= X.Y.Z`) to plugin specifications so users can declare version requirements and have fettle handle updates automatically.
 
 **Architecture:** New `constraint.ts` module handles parsing and validation. `profiles.ts` gains constraint merging (higher wins). `diff.ts` becomes constraint-aware. `install.ts` adds smart refresh when constraints unsatisfied.

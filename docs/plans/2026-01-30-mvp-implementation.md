@@ -1,7 +1,5 @@
 # Fettle MVP Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Build a CLI tool that syncs Claude Code plugins to a declared state in `.claude/fettle.toml`.
 
 **Architecture:** Node.js CLI using Commander for arg parsing, smol-toml for config, shelling out to `claude` CLI for plugin operations. TDD with Vitest.

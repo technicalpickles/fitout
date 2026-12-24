@@ -1,7 +1,5 @@
 # Claude Integration Implementation Plan
 
-> **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
-
 **Goal:** Add `--hook` flag to `apply` command and `init` command to wire Fettle into Claude's SessionStart hook.
 
 **Architecture:** Extend existing `runApply()` with hook mode that changes output behavior. New `init` command reads/writes `~/.claude/settings.json` to add hook config.
